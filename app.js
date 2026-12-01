@@ -2,7 +2,7 @@
 var CHANNEL = "https://www.youtube.com/channel/UCXvUgmgFQgakKkluR7Dvdwg";
 var GITHUB = "https://github.com/Shetewy-Soft-AI";
 var COURSE_REPO = "https://github.com/Shetewy-Soft-AI/shetewy-programming-course";
-var LESSON_DIRS = {1:"01-what-is-programming",2:"02-problem-solving",3:"03-algorithm",4:"04-flowchart",5:"05-pseudocode",6:"06-programming-languages",7:"07-compiler-vs-interpreter",8:"08-variables-data-types"};
+var LESSON_DIRS = {1:"01-what-is-programming",2:"02-problem-solving",3:"03-algorithm",4:"04-flowchart",5:"05-pseudocode",6:"06-programming-languages",7:"07-compiler-vs-interpreter",8:"08-variables-data-types",9:"09-operators-conditions"};
 var SECTIONS = [
   {id:"fund", name:"المرحلة 1", en:"Programming Fundamentals", desc:"10 دروس: إزاي الكمبيوتر بينفذ التعليمات، وإزاي نفكر في حل المشكلات قبل ما نكتب كود."},
   {id:"py", name:"المرحلة 2", en:"Python Basics", desc:"25 درس: أول كود حقيقي، المتغيرات والشروط والتكرار والدوال، وتمارين ومشروع صغير."},
@@ -17,7 +17,7 @@ var LESSONS = [
   {n:6, sec:"fund", title:"Programming Languages & Source Code", sub:"Programming Languages & Source Code", vid:"nDNcmwz5jqo"},
   {n:7, sec:"fund", title:"Compiler vs Interpreter + Why Python", sub:"Compiler vs Interpreter + Why Python", vid:"4h6ZdvRozNU"},
   {n:8, sec:"fund", title:"Variables & Data Types (Concept)", sub:"Variables & Data Types (Concept)", vid:"WjxLt3PiPVc"},
-  {n:9, sec:"fund", title:"Operators & Conditions (Concept)", sub:"Operators & Conditions (Concept)", vid:null},
+  {n:9, sec:"fund", title:"Operators & Conditions (Concept)", sub:"Operators & Conditions (Concept)", vid:"8l6Bl_epbt4"},
   {n:10, sec:"fund", title:"Loops & Functions (Concept)", sub:"Loops & Functions (Concept)", vid:null},
   {n:11, sec:"py", title:"Introduction to Python", sub:"", vid:null},
   {n:12, sec:"py", title:"Installing Python & Setting Up the Environment", sub:"", vid:null},
